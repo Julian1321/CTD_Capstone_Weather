@@ -16,6 +16,7 @@ Tool and Libraries:
 - Python
 - Selenium
 - Pandas
+- SQLite
 
 Data Cleaning:
 The original dataset contained 45 rows and 10 columns
@@ -39,3 +40,9 @@ Future Development:
 - Store cleaned data in a SQLite database.
 - Analyze weather data using SQL queries.
 - Create an interactive dashboard using Streamlit.
+
+SQLite Database:
+I used SQLite to store the raw and cleaned weather data in two separate tables.
+
+raw_weather - Contains the original weather forecast data
+clean_weather - Contains the cleaned and transformed data

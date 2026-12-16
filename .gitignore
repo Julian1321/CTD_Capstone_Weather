@@ -224,3 +224,4 @@ __marimo__/
 
 weather_raw.csv
 weather_clean.csv
+weather.db
