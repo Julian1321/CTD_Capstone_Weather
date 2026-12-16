@@ -1,2 +1,41 @@
-# CTD_Capstone_Weather
-Weather data analysis using Selenium, Pandas, SQLite, and Streamlit.
+Overview:
+My project compares weather forecasts in Manchester, England, Chicago, Illinois, and Hamilton, New York.
+
+The goal is to explore difference in temperature, weather conditions, humidity, wind speed, and precipitation across the 3 locations.
+
+Data source:
+https://www.timeanddate.com/weather/
+
+Research Questions:
+- Which city has the highest and lowest temperatures?
+- How do temperatures vary over the forecast period?
+- Which city has the highest chance of precipitation?
+- How do humidity and wind speed differ across cities?
+
+Tool and Libraries:
+- Python
+- Selenium
+- Pandas
+
+Data Cleaning:
+The original dataset contained 45 rows and 10 columns
+
+I checked for missing values, removed duplicates, standardized datesm converted weather measurements into numerical values, and separated hugh and low temperature range. 
+
+I also created average temperature and temperature range.
+
+The cleaned dataset contains 45 rows and 13 columns with no missing values.
+
+Project files:
+- scrape_weather.py: Web scraping and data cleaning
+- weather_raw.csv: Original weather forecast data
+- weather_raw.csv: Cleaned weather forecast data
+- requirments.txt: Python dependencies.
+
+Limitations:
+The data represents weather forecasts and not actual historicial weather observations.
+
+Future Development:
+- Store cleaned data in a SQLite database.
+- Analyze weather data using SQL queries.
+- Create an interactive dashboard using Streamlit.
