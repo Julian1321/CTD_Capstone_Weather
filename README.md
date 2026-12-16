@@ -46,3 +46,12 @@ I used SQLite to store the raw and cleaned weather data in two separate tables.
 
 raw_weather - Contains the original weather forecast data
 clean_weather - Contains the cleaned and transformed data
+
+Database Validation and SQL Analysis:
+I validated the cleaned dataset by checking for missing values, duplicate records, duplicate city and date combinations, and invalid temperature ranges.
+
+All validation checks passed successfully.
+
+Both SQLite tables contain 45 records, with 15 weather forecast records for each city.
+
+I used SQL aggregation functions to compare weather forecasts of three places.
