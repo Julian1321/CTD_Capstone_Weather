@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+weather_raw.csv
+weather_clean.csv
+weather.db
