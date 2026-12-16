@@ -55,3 +55,64 @@ All validation checks passed successfully.
 Both SQLite tables contain 45 records, with 15 weather forecast records for each city.
 
 I used SQL aggregation functions to compare weather forecasts of three places.
+
+## Dashboard
+I created an interactive dashboard using Streamlit and Plotly to compare weather forecasts in Manchester, Chicago, and Hamilton, New York.
+
+The dashboard includes four visualizations:
+
+- Daily temperature trends
+- Average high and low temperatures
+- Daily chance of precipitation
+- Humidity and wind speed
+
+Users can filter the data by city and date range.
+
+Command-Line SQL Analysis:
+
+I created query_weather.py to allow users to explore
+weather data through SQL queries without opening
+the dashboard.
+
+## Findings
+- Manchester had the warmest average forecast temperatures.
+- Manchester had the highest average humidity and chance of precipitation.
+- Chicago had the highest average wind speed.
+- Hamilton had the highest and lowest individual forecast temperatures.
+
+These findings are based on the December 15-29, 2026 forecast data.
+
+## How to Run the Project
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+Collect weather data using Selenium:
+
+```bash
+python scrape_weather.py
+```
+
+Create the SQLite database:
+
+```bash
+python create_database.py
+```
+
+Run the SQL analysis:
+
+```bash
+python query_weather.py
+```
+
+Launch the interactive dashboard:
+
+```bash
+python -m streamlit run streamlit_app.py
+```
+
+## Dashboard Screenshot:
+![Weather Dashboard](dashboard.png)
